@@ -38,7 +38,7 @@ public class DadosRegistroConta implements UserDetails {
         this.senha = senha;
     }
 
-    public void atualizarInformaçoes(DadosAtualizacaoDoUsuarioDto dadosAtualizacaoDoUsuarioDto, PasswordEncoder passwordEncoder) {
+    public void atualizarInformacoes(DadosAtualizacaoDoUsuarioDto dadosAtualizacaoDoUsuarioDto, PasswordEncoder passwordEncoder) {
         if (dadosAtualizacaoDoUsuarioDto.email() != null && !dadosAtualizacaoDoUsuarioDto.email().isBlank()) {
             this.email = dadosAtualizacaoDoUsuarioDto.email();
         }

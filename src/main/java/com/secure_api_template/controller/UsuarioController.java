@@ -64,7 +64,7 @@ public class UsuarioController {
         if (dadosAntigosDoUsario.isPresent()) {
             DadosRegistroConta novosDadosDoUsuario = dadosAntigosDoUsario.get();
 
-            novosDadosDoUsuario.atualizarInformaçoes(dadosAtualizacaoDoUsuarioDto, passwordEncoder);
+            novosDadosDoUsuario.atualizarInformacoes(dadosAtualizacaoDoUsuarioDto, passwordEncoder);
 
             usuarioRepository.save(novosDadosDoUsuario);
             return ResponseEntity.ok(new DadosDetalhamentoUsuarioDto(novosDadosDoUsuario));
